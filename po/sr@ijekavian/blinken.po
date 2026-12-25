@@ -1,0 +1,276 @@
+# Translation of blinken.po into Serbian.
+# Slobodan Simic <slsimic@gmail.com>, 2005.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2006, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: blinken\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-26 00:57+0000\n"
+"PO-Revision-Date: 2026-12-24 21:10+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.10.2\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Слободан Симић,Немања Хиршл"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "slsimic@gmail.com,nemhirsl@gmail.com"
+
+#: blinken.cpp:69 ui/Blinken.qml:200
+#, kde-format
+msgctxt ""
+"If the Steve font that is used by Blinken by default to show status messages "
+"does not support any of the characters of your language, please translate "
+"that message to 1 and KDE standard font will be used to show the texts, if "
+"not translate it to 0"
+msgid "0"
+msgstr "1"
+
+#: blinken.cpp:181 ui/Blinken.qml:189
+#, kde-format
+msgid "Sounds"
+msgstr "Звуци"
+
+#: blinken.cpp:182
+#, kde-format
+msgid "Font"
+msgstr "Фонт"
+
+#: blinken.cpp:224 ui/GameOptions.qml:29
+#, kde-format
+msgctxt "@action:button Start a new game"
+msgid "Start"
+msgstr "Покрени"
+
+#: blinken.cpp:236 ui/GameOptions.qml:169
+#, kde-format
+msgid "Restart"
+msgstr "Поново покрени"
+
+#: blinken.cpp:414 ui/Blinken.qml:137
+#, kde-format
+msgid "Enter Your Name"
+msgstr "Унесите своје име"
+
+#: blinken.cpp:414 ui/Blinken.qml:141
+#, kde-format
+msgctxt "@label:textbox refers to the user's name"
+msgid "Name:"
+msgstr "Име:"
+
+#: blinken.cpp:690
+#, kde-format
+msgid "Restart the game"
+msgstr "Поново покрени игру"
+
+#: blinken.cpp:692
+#, kde-format
+msgid "Quit Blinken"
+msgstr "Напусти К‑трептај"
+
+#: blinken.cpp:693
+#, kde-format
+msgid "View Highscore Table"
+msgstr "Прикажи табелу резултата"
+
+#: blinken.cpp:698
+#, kde-format
+msgid "Show Settings"
+msgstr "Прикажи поставке"
+
+#: blinken.cpp:699
+#, kde-format
+msgid "Hide Settings"
+msgstr "Сакриј поставке"
+
+#: blinken.cpp:702
+#, kde-format
+msgid "2nd Level"
+msgstr "2. ниво"
+
+#: blinken.cpp:703
+#, kde-format
+msgid "1st Level"
+msgstr "1. ниво"
+
+#: blinken.cpp:704
+#, kde-format
+msgid "Random Level"
+msgstr "Случајни ниво"
+
+#: blinken.cpp:705
+#, kde-format
+msgid "Press the key for this button"
+msgstr "Притисните тастер за ово дугме"
+
+#: blinken.cpp:706
+#, kde-format
+msgid "Click any button to change its key"
+msgstr "Кликните на неко дугме да измијените његов тастер"
+
+#: blinken.cpp:712 ui/Blinken.qml:90 ui/Blinken.qml:243
+#, kde-format
+msgid "Press Start to begin"
+msgstr "Притисните „Покрени“ да почнете"
+
+#: blinken.cpp:716 ui/Blinken.qml:250
+#, kde-format
+msgid "Set the Difficulty Level..."
+msgstr "Поставите ниво тежине..."
+
+#: blinken.cpp:726 ui/Blinken.qml:258
+#, kde-format
+msgid "Next sequence in 3..."
+msgstr "Сљедећа секвенца у 3..."
+
+#: blinken.cpp:739 ui/Blinken.qml:266
+#, kde-format
+msgid "Next sequence in 3, 2..."
+msgstr "Сљедећа секвенца у 3, 2..."
+
+#: blinken.cpp:743 ui/Blinken.qml:268
+#, kde-format
+msgid "Next sequence in 2..."
+msgstr "Сљедећа секвенца у 2..."
+
+#: blinken.cpp:757 ui/Blinken.qml:277
+#, kde-format
+msgid "Next sequence in 3, 2, 1..."
+msgstr "Сљедећа секвенца у 3, 2, 1..."
+
+#: blinken.cpp:761 ui/Blinken.qml:279
+#, kde-format
+msgid "Next sequence in 2, 1..."
+msgstr "Сљедећа секвенца у 2, 1..."
+
+#: blinken.cpp:773 ui/Blinken.qml:286
+#, kde-format
+msgid "Remember this sequence..."
+msgstr "Запамти ову секвенцу..."
+
+#: blinken.cpp:784 ui/Blinken.qml:292
+#, kde-format
+msgid "Repeat the sequence"
+msgstr "Понови секвенцу"
+
+#: blinken.cpp:801 ui/GameOptions.qml:100
+#, kde-format
+msgid "2"
+msgstr "2"
+
+#: blinken.cpp:802 ui/GameOptions.qml:68
+#, kde-format
+msgid "1"
+msgstr "1"
+
+#: blinken.cpp:803 ui/GameOptions.qml:132
+#, kde-format
+msgid "?"
+msgstr "?"
+
+#: blinken.cpp:807
+#, kde-format
+msgctxt "@label:chooser which level is currently being played"
+msgid "Level"
+msgstr "Ниво"
+
+#. i18n: ectx: label, entry (playSounds), group (general)
+#: blinken.kcfg:9
+#, kde-format
+msgid "Play sounds"
+msgstr "Пуштај звуке"
+
+#. i18n: ectx: label, entry (customFont), group (general)
+#: blinken.kcfg:13 ui/Blinken.qml:197
+#, kde-format
+msgid "Use custom font for status text"
+msgstr "Користи посебан фонт за статусни текст"
+
+#: highscoredialog.cpp:137
+#, kde-format
+msgctxt "@title:window the highest scores for each level are shown"
+msgid "Highscores"
+msgstr "Резултати"
+
+#: highscoredialog.cpp:148 ui/HighScoreLists.qml:65
+#, kde-format
+msgctxt "@title:group High scores Level 1 tab title"
+msgid "Level 1"
+msgstr "Ниво 1"
+
+#: highscoredialog.cpp:149 ui/HighScoreLists.qml:69
+#, kde-format
+msgctxt "@title:group High scores Level 2 tab title"
+msgid "Level 2"
+msgstr "Ниво 2"
+
+#: highscoredialog.cpp:150 ui/HighScoreLists.qml:73
+#, kde-format
+msgctxt "@title:group High scores Level ? tab tible"
+msgid "Level ?"
+msgstr "Ниво ?"
+
+#: main.cpp:50 ui/Blinken.qml:16
+#, kde-format
+msgid "Blinken"
+msgstr "К‑трептај"
+
+#: main.cpp:50
+#, kde-format
+msgid "A memory enhancement game"
+msgstr "Игра за боље памћење"
+
+#: main.cpp:50
+#, kde-format
+msgid ""
+"© 2005-2007 Albert Astals Cid\n"
+"SPDX-FileCopyrightText: 2005-2007 Danny Allen "
+msgstr ""
+"© 2005–2007, Алберт Асталс Сид\n"
+"© 2005–2007, Дени Ален"
+
+#: main.cpp:51
+#, kde-format
+msgid "Albert Astals Cid"
+msgstr "Алберт Асталс Сид"
+
+#: main.cpp:51
+#, kde-format
+msgid "Coding"
+msgstr "Кодирање"
+
+#: main.cpp:52
+#, kde-format
+msgid "Danny Allen"
+msgstr "Дени Ален"
+
+#: main.cpp:52
+#, kde-format
+msgid "Design, Graphics and Sounds"
+msgstr "Дизајн, графика и звуци"
+
+#: main.cpp:53
+#, kde-format
+msgid "Steve Jordi"
+msgstr "Steve Jordi"
+
+#: main.cpp:53
+#, kde-format
+msgid "GPL'ed his 'Steve' font so that we could use it"
+msgstr "GPL‑овао свој фонт „Steve“ да бисмо га могли користити"
