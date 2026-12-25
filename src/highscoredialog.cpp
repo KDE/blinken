@@ -164,5 +164,3 @@ void highScoreDialog::showLevel(int level)
 	
 	exec();
 }
-
-#include "moc_highscoredialog.cpp"
