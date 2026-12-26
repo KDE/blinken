@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2010, 2011.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: blinken\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 00:57+0000\n"
-"PO-Revision-Date: 2024-02-29 11:09+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -60,7 +61,7 @@ msgstr "Sākt"
 #: blinken.cpp:236 ui/GameOptions.qml:169
 #, kde-format
 msgid "Restart"
-msgstr "Pārstartēt"
+msgstr "Sākt no jauna"
 
 #: blinken.cpp:414 ui/Blinken.qml:137
 #, kde-format
@@ -241,8 +242,8 @@ msgid ""
 "© 2005-2007 Albert Astals Cid\n"
 "SPDX-FileCopyrightText: 2005-2007 Danny Allen "
 msgstr ""
-"© 2005—2007 Albert Astals Cid\n"
-"SPDX-FileCopyrightText: 2005—2007 Danny Allen "
+"© 2005–2007 Albert Astals Cid\n"
+"SPDX-FileCopyrightText: 2005–2007 Danny Allen "
 
 #: main.cpp:51
 #, kde-format
